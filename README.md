@@ -7,4 +7,4 @@
 - الموقع يعمل بدون إنترنت بعد أول زيارة
 - نسخة الويب تُثبَّت على الهاتف من قائمة المتصفح: «إضافة إلى الشاشة الرئيسية»
 
-الموقع: https://jamesronaldo4711-pixel.github.io/nour/
+الموقع: https://eslamkaram-eg.github.io/nour/
